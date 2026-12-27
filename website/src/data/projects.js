@@ -1,0 +1,500 @@
+// SAMPLE PROJECT DATA — editable placeholders.
+// Names, locations, years and narratives below are illustrative until the
+// studio's real portfolio is supplied. Replace the entries and drop in real
+// photography; every page reads from this file.
+
+export const projectCategories = [
+  "All Projects",
+  "Residential",
+  "Commercial",
+  "Retail",
+  "Hospitality",
+  "Offices",
+  "Landscape",
+  "Exhibition",
+];
+
+export const projects = [
+  {
+    slug: "north-bay-villa",
+    name: "North Bay Villa",
+    category: "Residential",
+    location: "Al Mouj, Muscat",
+    year: "2025",
+    hero: "/images/proj-northbay.jpg",
+    heroAlt:
+      "Minimalist concrete villa with a cantilevered slab beside a lap pool at blue hour",
+    cardSpan: "wide",
+    summary:
+      "A low-slung concrete villa organised around a shaded courtyard and a long view to the water.",
+    overview: [
+      "The plot faces the water but sits behind a busy approach road. The villa turns its back on the street and opens entirely to the north: a single storey of living space under a deep cantilever, with the pool running the full length of the terrace.",
+      "Bedrooms sit in a quieter wing behind the courtyard, so the house has two moods — a social, open edge to the water and a private, shaded core for the family.",
+    ],
+    concept:
+      "One continuous roof plane, held on two stone masses, sheltering a sequence of open rooms. The architecture is deliberately quiet so the light, the water and the planting carry the atmosphere.",
+    challenges: [
+      "A long, narrow plot with an unattractive street elevation.",
+      "Strong afternoon sun on the western boundary.",
+      "A client brief that asked for generous entertaining space without a large built footprint.",
+    ],
+    solutions: [
+      "Reoriented the plan to the north, using the street elevation for service and privacy.",
+      "A deep overhang and vertical concrete fins shade the west glazing.",
+      "Sliding walls merge the living room, terrace and pool deck into one space for entertaining.",
+    ],
+    materials: [
+      "Board-formed concrete",
+      "Honed Omani beige limestone",
+      "Smoked oak ceilings",
+      "Bronze-framed glazing",
+      "Lime plaster",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-pool.jpg",
+        alt: "Villa terrace at dusk with loungers beside a reflecting pool",
+      },
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Travertine surface with ceramic bowls in low afternoon light",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Architecture, interiors, landscape" },
+      { label: "Site", value: "1,240 m²" },
+      { label: "Built area", value: "620 m²" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "sands-residence",
+    name: "Sands Residence",
+    category: "Residential",
+    location: "Qurum, Muscat",
+    year: "2024",
+    hero: "/images/proj-sands.jpg",
+    heroAlt:
+      "Living room with travertine walls, walnut ceiling and ivory boucle seating",
+    cardSpan: "tall",
+    summary:
+      "Travertine, walnut and soft linen: an interior tuned to the way the family actually lives.",
+    overview: [
+      "A complete interior for a family apartment: living, dining, kitchen, three bedrooms and a study, reorganised around a single material language rather than a set of separate rooms.",
+      "The existing layout was closed and dark. Removing two partitions created a long living spine along the windows, with the kitchen and dining held in a warmer, timber-lined volume.",
+    ],
+    concept:
+      "A stone plinth and a timber canopy. Everything below eye level is stone and textile; everything above is warm wood and shadow. The result is calm at midday and glowing at dusk.",
+    challenges: [
+      "Low ceilings and limited natural light in the central rooms.",
+      "A strict service core that could not be moved.",
+      "Family life with young children and frequent guests.",
+    ],
+    solutions: [
+      "Opened the plan along the glazed facade and kept a single circulation spine.",
+      "Used a continuous timber ceiling to draw the eye outward and hide services.",
+      "Specified durable, repairable finishes: honed stone, oak, wool and performance linen.",
+    ],
+    materials: [
+      "Roman travertine",
+      "Smoked walnut",
+      "Brushed oak flooring",
+      "Wool boucle and linen",
+      "Antique brass",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-wood.jpg",
+        alt: "Living room with oak ceiling, timber screens and low seating",
+      },
+      {
+        src: "/images/detail-corridor.jpg",
+        alt: "Stone corridor opening to a softly lit lounge with a timber wall",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior design and fit-out" },
+      { label: "Area", value: "310 m²" },
+      { label: "Duration", value: "7 months" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "marble-house",
+    name: "Marble House",
+    category: "Residential",
+    location: "Al Ghubrah, Muscat",
+    year: "2024",
+    hero: "/images/proj-marble.jpg",
+    heroAlt:
+      "Monolithic travertine kitchen island with walnut cabinetry and plaster hood",
+    cardSpan: "tall",
+    summary:
+      "A monolithic stone kitchen at the centre of a family home, built around one piece of travertine.",
+    overview: [
+      "The brief was unusually specific: a kitchen that could host a family of six every day and forty guests twice a year, with one piece of stone as its centre.",
+      "We designed the room around a single 3.2-metre travertine island, with a full-height walnut wall concealing appliances and a plaster hood that reads as architecture rather than equipment.",
+    ],
+    concept:
+      "Reduce the kitchen to three gestures — stone, timber and light — and let the material do the talking.",
+    challenges: [
+      "A narrow room with structural columns on both sides.",
+      "Heavy daily use with a large family.",
+      "Integrating professional appliances without a commercial look.",
+    ],
+    solutions: [
+      "Used the columns to define a working galley behind the island.",
+      "A single-slab island with a waterfall end for durability and presence.",
+      "Full-height walnut joinery absorbs storage, appliances and the fridge wall.",
+    ],
+    materials: [
+      "Travertine slab",
+      "Solid walnut",
+      "Lime plaster",
+      "Brushed brass tapware",
+      "Hand-glazed ceramic",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-marble.jpg",
+        alt: "Marble and walnut kitchen with a deep stone counter and open shelf",
+      },
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Stone countertop with ceramics in soft directional light",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior design and build" },
+      { label: "Area", value: "48 m²" },
+      { label: "Duration", value: "4 months" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "atelier-boutique",
+    name: "Atelier Boutique",
+    category: "Retail",
+    location: "Shati Al Qurum, Muscat",
+    year: "2025",
+    hero: "/images/proj-atelier.jpg",
+    heroAlt:
+      "Boutique interior with lime plaster walls, stone plinths and a bronze clothing rail",
+    cardSpan: "wide",
+    summary:
+      "A calm, gallery-like retail environment for a fashion label — closer to a private dressing room than a shop.",
+    overview: [
+      "The label asked for a space that felt like a residence rather than a store: unhurried, tactile, with room to breathe between pieces.",
+      "We stripped the unit back to its shell and rebuilt it as a sequence of plaster volumes, with stone plinths for accessories and a single bronze rail running the length of the main wall.",
+    ],
+    concept:
+      "Retail as a quiet room. Light is low and pooled, materials are matte, and the product is the only thing that catches the eye.",
+    challenges: [
+      "A deep, narrow unit with no natural light.",
+      "A landlord shell with limited ceiling height.",
+      "High footfall on a busy promenade.",
+    ],
+    solutions: [
+      "Layered lighting — wall washers, plinth spots and a warm ceiling wash — to build depth.",
+      "Recessed the ceiling services to gain height where it matters.",
+      "Specified impact-resistant plaster and sealed stone for a busy retail floor.",
+    ],
+    materials: [
+      "Lime plaster",
+      "Honed limestone",
+      "Brushed bronze",
+      "Smoked oak",
+      "Sheer linen",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Ceramic vessels and stone plinth in warm light",
+      },
+      {
+        src: "/images/detail-marble.jpg",
+        alt: "Stone and timber retail counter detail",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior design and build" },
+      { label: "Area", value: "120 m²" },
+      { label: "Duration", value: "3 months" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "dune-pavilion",
+    name: "Dune Pavilion",
+    category: "Hospitality",
+    location: "Seeb, Muscat",
+    year: "2024",
+    hero: "/images/proj-dune.jpg",
+    heroAlt:
+      "Restaurant interior with plaster arches, leather banquettes and warm pendant lighting",
+    cardSpan: "tall",
+    summary:
+      "A sixty-cover restaurant built around sculpted plaster arches and a long walnut counter.",
+    overview: [
+      "A new restaurant for a coastal site, with a brief for warmth, intimacy and a room that photographs as well at night as it feels at lunch.",
+      "The plan is arranged as a series of arches that step down in scale from the entrance to the private dining room, with the open kitchen and counter forming the spine.",
+    ],
+    concept:
+      "Borrow the geometry of the region without quoting it literally: soft arches, deep reveals, low light and a palette of clay, leather and stone.",
+    challenges: [
+      "A tight kitchen and back-of-house brief in a modest footprint.",
+      "Acoustics in a hard, arched volume.",
+      "A six-month opening deadline.",
+    ],
+    solutions: [
+      "Compressed the back of house into a linear service band along the rear wall.",
+      "Specified acoustic plaster and upholstered banquettes to control reverberation.",
+      "Prefabricated the arch formwork so the plasterwork could run in parallel with services.",
+    ],
+    materials: [
+      "Clay plaster",
+      "Travertine tables",
+      "Caramel leather",
+      "Solid walnut",
+      "Hand-thrown ceramic",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-wood.jpg",
+        alt: "Warm timber-lined dining room with low seating",
+      },
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Tabletop still life with ceramics in low light",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior design and build" },
+      { label: "Covers", value: "60" },
+      { label: "Area", value: "240 m²" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "courtyard-office",
+    name: "Courtyard Office",
+    category: "Offices",
+    location: "Al Khuwair, Muscat",
+    year: "2025",
+    hero: "/images/proj-office.jpg",
+    heroAlt:
+      "Office interior with a long walnut table, oak slat wall and linen curtains",
+    cardSpan: "wide",
+    summary:
+      "A workplace that borrows the calm of a residential interior instead of the language of an office.",
+    overview: [
+      "A headquarters for a family investment office: fourteen workstations, three meeting rooms, a library and a majlis for receiving guests.",
+      "The plan is arranged around a planted courtyard, so every desk has a view of something living and the meeting rooms borrow daylight from the centre.",
+    ],
+    concept:
+      "Office as a house. Domestic materials, generous ceiling height and soft light, with the technology carefully hidden.",
+    challenges: [
+      "Deep floor plate with limited perimeter glazing.",
+      "Confidentiality requirements in meeting rooms.",
+      "A traditional majlis alongside a contemporary workplace.",
+    ],
+    solutions: [
+      "An internal courtyard brings light and planting into the core.",
+      "Acoustic-rated glass partitions with concealed blinds for privacy.",
+      "A majlis detailed in the same palette but with its own seating geometry.",
+    ],
+    materials: [
+      "Oak slat joinery",
+      "Travertine",
+      "Wool broadloom",
+      "Blackened steel",
+      "Sheer linen",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-corridor.jpg",
+        alt: "Stone corridor with a framed opening to a lounge",
+      },
+      {
+        src: "/images/detail-wood.jpg",
+        alt: "Timber-panelled lounge with low seating",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior design and fit-out" },
+      { label: "Area", value: "540 m²" },
+      { label: "Workstations", value: "14" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "ghala-garden",
+    name: "Ghala Garden",
+    category: "Landscape",
+    location: "Ghala, Muscat",
+    year: "2023",
+    hero: "/images/proj-ghala.jpg",
+    heroAlt:
+      "Walled courtyard garden with stone paving, a water channel and date palms",
+    cardSpan: "tall",
+    summary:
+      "A walled garden of stone, water and shade, designed to be used after sunset.",
+    overview: [
+      "A private garden for a villa in Ghala, conceived as three outdoor rooms: a shaded entry court, a long water garden and a family lawn behind a screen wall.",
+      "The planting is deliberately restrained — date palms, olive, grasses and jasmine — so the architecture of the walls and water remains legible.",
+    ],
+    concept:
+      "Shade as the primary material. Walls, water and canopy do the work; planting softens the edges.",
+    challenges: [
+      "Very high summer temperatures and saline irrigation water.",
+      "A plot overlooked on two sides.",
+      "An existing mature palm that had to be kept.",
+    ],
+    solutions: [
+      "Planted a drought-tolerant palette with drip irrigation and mulched beds.",
+      "Used a two-metre screen wall and pergola to create privacy.",
+      "Designed the paving and water channel around the existing palm root zone.",
+    ],
+    materials: [
+      "Sandblasted limestone paving",
+      "Board-formed concrete walls",
+      "Blackened steel pergola",
+      "Gravel mulch",
+      "Native and adaptive planting",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-pool.jpg",
+        alt: "Water and stone garden at dusk",
+      },
+      {
+        src: "/images/detail-corridor.jpg",
+        alt: "Shaded garden corridor with stone flooring",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Landscape design" },
+      { label: "Area", value: "860 m²" },
+      { label: "Duration", value: "9 months" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "form-and-light",
+    name: "Form & Light",
+    category: "Exhibition",
+    location: "Muscat",
+    year: "2025",
+    hero: "/images/detail-corridor.jpg",
+    heroAlt:
+      "Minimal exhibition corridor with stone floors and a softly lit lounge beyond",
+    cardSpan: "tall",
+    summary:
+      "A temporary exhibition environment for a design festival, built from a single repeated portal.",
+    overview: [
+      "A 400-square-metre temporary exhibition for a regional design festival, with twelve exhibitors, a talk stage and a reading room.",
+      "The whole environment is made from one element — a plaster portal — repeated at different widths to create rooms, thresholds and display niches.",
+    ],
+    concept:
+      "One form, many rooms. Repetition gives the exhibition a clear rhythm and makes installation genuinely fast.",
+    challenges: [
+      "A nine-day build and a four-day show.",
+      "A venue with uneven floors and limited rigging.",
+      "Twelve exhibitors with different spatial needs.",
+    ],
+    solutions: [
+      "A single prefabricated portal system, levelled on adjustable feet.",
+      "Self-supporting walls, so no rigging was required.",
+      "Standardised display niches that each exhibitor could adapt.",
+    ],
+    materials: [
+      "Painted MDF and plaster",
+      "Recycled stone aggregate flooring",
+      "Diffused LED lighting",
+      "Natural canvas",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-wood.jpg",
+        alt: "Warm timber-lined exhibition lounge",
+      },
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Exhibition plinth with ceramic objects",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Exhibition design and build" },
+      { label: "Area", value: "400 m²" },
+      { label: "Build", value: "9 days" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
+    slug: "meridian-gallery",
+    name: "Meridian Gallery",
+    category: "Commercial",
+    location: "Muscat",
+    year: "2025",
+    hero: "/images/proj-meridian.jpg",
+    heroAlt:
+      "Double-height travertine lobby with a sculptural stone reception desk and olive tree",
+    cardSpan: "wide",
+    summary:
+      "A double-height travertine lobby that gives a commercial building a calm, unmistakable arrival.",
+    overview: [
+      "The ground floor of a new commercial building needed to work as lobby, gallery and informal meeting place, with a reception that could be staffed by one person.",
+      "We clad the double-height volume in travertine, set a sculptural stone desk off-axis, and placed a single olive tree under the clerestory to bring scale and life into the space.",
+    ],
+    concept:
+      "A stone room with one tree and one desk. Everything else is light.",
+    challenges: [
+      "A double-height volume that felt cavernous and echoey.",
+      "Building services and fire requirements in a feature wall.",
+      "A very hard material palette.",
+    ],
+    solutions: [
+      "Acoustic plaster ceilings and upholstered seating to soften reverberation.",
+      "Concealed service access behind removable stone panels.",
+      "Wool rugs and timber furniture to warm the stone.",
+    ],
+    materials: [
+      "Travertine cladding",
+      "Acoustic plaster",
+      "Brushed bronze",
+      "Smoked oak furniture",
+      "Wool rugs",
+    ],
+    gallery: [
+      {
+        src: "/images/detail-stone.jpg",
+        alt: "Stone reception detail with ceramic vessels",
+      },
+      {
+        src: "/images/detail-corridor.jpg",
+        alt: "Stone lobby corridor with framed openings",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Interior architecture" },
+      { label: "Area", value: "380 m²" },
+      { label: "Height", value: "7.2 m" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+];
+
+export const getProject = (slug) => projects.find((p) => p.slug === slug);
+
+export const relatedProjects = (slug, limit = 3) =>
+  projects
+    .filter((p) => p.slug !== slug)
+    .sort((a, b) => {
+      const current = getProject(slug);
+      if (!current) return 0;
+      return (
+        Number(b.category === current.category) -
+        Number(a.category === current.category)
+      );
+    })
+    .slice(0, limit);
