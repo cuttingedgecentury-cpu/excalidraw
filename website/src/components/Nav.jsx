@@ -39,9 +39,17 @@ export default function Nav() {
     <>
       <header className={`site-nav ${scrolled ? "is-scrolled" : ""}`}>
         <div className="site-nav__inner">
-          <Link to="/" className="brand" aria-label="Cutting Edge Century — home">
-            <span>Cutting Edge Century</span>
-            <span>Muscat, Oman</span>
+          <Link
+            to="/"
+            className="brand brand--logo"
+            aria-label="Cutting Edge Century — home"
+          >
+            <img
+              src="/images/logo-cec.png"
+              alt=""
+              width="593"
+              height="814"
+            />
           </Link>
 
           <nav className="site-nav__links" aria-label="Primary">
@@ -76,13 +84,6 @@ export default function Nav() {
               </span>
               Menu
             </button>
-            <Link
-              to="/"
-              className="site-nav__logo"
-              aria-label="Cutting Edge Century — home"
-            >
-              <img src="/images/logo-mark.png" alt="" width="593" height="570" />
-            </Link>
           </div>
         </div>
       </header>

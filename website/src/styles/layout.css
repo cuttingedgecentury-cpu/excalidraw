@@ -110,15 +110,14 @@
   gap: 16px;
 }
 
-.site-nav__logo {
-  display: inline-flex;
-  align-items: center;
-  line-height: 0;
+.brand--logo {
+  display: block;
+  padding-block: 4px;
 }
 
-.site-nav__logo img {
+.brand--logo img {
   display: block;
-  height: clamp(30px, 2.8vw, 38px);
+  height: clamp(46px, 4.6vw, 62px);
   width: auto;
 }
 
