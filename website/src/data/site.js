@@ -68,7 +68,7 @@ export const services = [
       "Architectural concepts, spatial planning, technical development and considered design solutions.",
     image: "/images/hero-villa.jpg",
     imageAlt:
-      "Contemporary concrete villa with deep overhangs and a reflecting pool at dusk",
+      "White coastal villa above the sea with an infinity pool and landscaped terraces",
     intro: [
       "Architecture begins with a question: how should this place be lived in? We start with the site, the light, the climate and the daily rhythms of the people who will use it, then shape a building around those answers.",
       "Our studio develops each project from early massing studies through to technical drawings and site supervision — a single line of thinking from the first sketch to the last junction detail.",

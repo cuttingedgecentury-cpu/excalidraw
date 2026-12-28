@@ -64,7 +64,7 @@ export default function Home() {
               <div className="media media--ratio-43">
                 <img
                   src="/images/hero-villa.jpg"
-                  alt="Contemporary concrete villa at dusk with warm interior light and a reflecting pool"
+                  alt="White coastal villa above the sea with an infinity pool and landscaped terraces"
                   fetchPriority="high"
                 />
               </div>
