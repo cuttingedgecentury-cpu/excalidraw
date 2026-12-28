@@ -76,6 +76,13 @@ export default function Nav() {
               </span>
               Menu
             </button>
+            <Link
+              to="/"
+              className="site-nav__logo"
+              aria-label="Cutting Edge Century — home"
+            >
+              <img src="/images/logo-mark.png" alt="" width="593" height="570" />
+            </Link>
           </div>
         </div>
       </header>

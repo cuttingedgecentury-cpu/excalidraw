@@ -110,6 +110,18 @@
   gap: 16px;
 }
 
+.site-nav__logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.site-nav__logo img {
+  display: block;
+  height: clamp(30px, 2.8vw, 38px);
+  width: auto;
+}
+
 .nav-toggle {
   display: none;
   align-items: center;
