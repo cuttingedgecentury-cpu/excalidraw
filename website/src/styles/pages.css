@@ -2,25 +2,120 @@
    Page-level composition
    ========================================================================== */
 
-/* ---------- Hero ---------- */
+/* ---------- Hero (scroll-scrubbed film) ---------- */
 
-/* ---------- Hero (film) ---------- */
-
-.hero--video {
+/* The track is the scroll distance; the stage stays pinned inside it while
+   scroll progress carries the film from its first frame to its last. */
+.hero-film {
   position: relative;
+  height: var(--hero-track, 340vh);
+  background: var(--charcoal);
+}
+
+.hero-film--static {
+  height: auto;
+}
+
+.hero--film {
+  position: sticky;
+  top: var(--nav-h);
   display: flex;
-  min-height: clamp(520px, 78vh, 820px);
+  height: calc(100vh - var(--nav-h));
+  height: calc(100dvh - var(--nav-h));
+  min-height: 0;
   overflow: hidden;
   color: #fff;
   background: #1b1b19 url("/images/hero-villa.jpg") center / cover no-repeat;
 }
 
-.hero__video {
+.hero-film--static .hero--film {
+  position: relative;
+  top: auto;
+}
+
+.hero__video,
+.hero__poster {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
+}
+
+.hero__video {
+  opacity: 0;
+  transition: opacity 0.9s var(--ease);
+}
+
+.hero--film.is-ready .hero__video {
+  opacity: 1;
+}
+
+.hero__video.is-failed {
+  display: none;
+}
+
+.hero__poster {
+  transition: opacity 0.7s var(--ease);
+}
+
+.hero--film.is-ready .hero__poster {
+  opacity: 0;
+}
+
+/* Loading: a hairline, never a spinner, over the film's first frame. */
+.hero__loading {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  transform: translate(-50%, -50%);
+  font-size: 0.5625rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+  transition:
+    opacity 0.7s var(--ease),
+    visibility 0.7s;
+}
+
+.hero__loading.is-done {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.hero__loading-line {
+  position: relative;
+  display: block;
+  width: 84px;
+  height: 1px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.hero__loading-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: rgba(255, 255, 255, 0.85);
+  transform: translateX(-100%);
+  animation: heroLoading 1.5s var(--ease) infinite;
+}
+
+@keyframes heroLoading {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
 }
 
 .hero__overlay {
@@ -32,6 +127,7 @@
   gap: clamp(26px, 4vw, 54px);
   width: 100%;
   padding-block: clamp(22px, 3vw, 40px) clamp(26px, 3.4vw, 48px);
+  will-change: opacity, transform;
 }
 
 /* Scrim: keeps the copy legible over every frame of the film. */
@@ -93,12 +189,6 @@
   background: #fff;
   border-color: #fff;
   color: var(--charcoal);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero__video {
-    visibility: hidden;
-  }
 }
 
 .hero__top {
@@ -855,6 +945,10 @@
 }
 
 @media (max-width: 760px) {
+  .hero-film {
+    --hero-track: 300vh;
+  }
+
   .hero__title {
     font-size: clamp(2.65rem, 10.4vw, 4rem);
   }

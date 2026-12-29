@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import PageMeta from "../components/PageMeta.jsx";
+import HeroFilm from "../components/HeroFilm.jsx";
 import Reveal from "../components/Reveal.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
 import TestimonialCarousel from "../components/TestimonialCarousel.jsx";
@@ -21,61 +22,8 @@ export default function Home() {
     <>
       <PageMeta description="Cutting Edge Century designs and delivers exceptional architecture, interiors and design-build projects in Muscat, Oman — from first concept to final handover." />
 
-      {/* 01 — Hero */}
-      <section className="hero hero--video">
-        <video
-          className="hero__video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster="/images/hero-villa.jpg"
-          aria-hidden="true"
-          tabIndex={-1}
-        >
-          <source src="/videos/hero.mp4" type="video/mp4" />
-        </video>
-
-        <div className="hero__overlay">
-          <div className="container">
-            <div className="hero__top">
-              <p className="eyebrow">
-                <span className="eyebrow__index">01</span>
-                Architecture &amp; design — Muscat, Oman
-              </p>
-              <p className="micro">Designing spaces. Building experiences.</p>
-            </div>
-
-            <div className="hero__body">
-              <h1 className="hero__title">
-                Spaces.
-                <br />
-                Designed with
-                <br />
-                <em>Purpose.</em>
-              </h1>
-
-              <div className="hero__aside">
-                <p className="lede">
-                  We design and deliver exceptional spaces through thoughtful
-                  architecture, refined interiors and precision-driven
-                  execution.
-                </p>
-                <div className="hero__actions">
-                  <Link to="/portfolio" className="btn btn--solid">
-                    Explore our work
-                    <ArrowUpRight className="btn__arrow" />
-                  </Link>
-                  <Link to="/about" className="btn btn--outline">
-                    Discover our studio
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 01 — Hero: scroll-scrubbed film */}
+      <HeroFilm />
 
       {/* 02 — Services */}
       <section className="section">
