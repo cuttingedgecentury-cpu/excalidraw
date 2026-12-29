@@ -96,7 +96,7 @@ export const services = [
       "Residential, commercial, retail and hospitality interiors designed around function, beauty and timelessness.",
     image: "/images/proj-sands.jpg",
     imageAlt:
-      "Travertine-walled living room with walnut ceiling and ivory seating",
+      "Formal living room with panelled walls, deep sofas and warm brass lighting",
     intro: [
       "An interior should feel inevitable — as though it could not have been arranged any other way. We work with proportion, daylight and a restrained material palette to reach that quietness.",
       "Every room is planned around how it is actually used: where the morning light lands, where people gather, where things are put down. Then the finishes, joinery, lighting and furniture are drawn to suit.",
@@ -123,7 +123,7 @@ export const services = [
     short:
       "Private villas and homes designed around family life, privacy and a sense of arrival.",
     image: "/images/proj-northbay.jpg",
-    imageAlt: "Minimalist villa beside a lap pool at blue hour",
+    imageAlt: "White two-storey villa with a pool terrace opening to the sea",
     intro: [
       "A home carries more responsibility than any other building. It has to hold privacy and hospitality, shade and openness, ceremony and ordinary evenings — often in the same hour.",
       "We design villas and residences from the outside in and the inside out at the same time, so the plan, the facade and the interiors resolve as one idea.",

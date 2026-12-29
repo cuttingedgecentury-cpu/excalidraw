@@ -23,7 +23,7 @@ export const projects = [
     year: "2025",
     hero: "/images/proj-northbay.jpg",
     heroAlt:
-      "Minimalist concrete villa with a cantilevered slab beside a lap pool at blue hour",
+      "White two-storey villa with a pool terrace opening to the sea",
     cardSpan: "wide",
     summary:
       "A low-slung concrete villa organised around a shaded courtyard and a long view to the water.",
@@ -75,7 +75,7 @@ export const projects = [
     year: "2024",
     hero: "/images/proj-sands.jpg",
     heroAlt:
-      "Living room with travertine walls, walnut ceiling and ivory boucle seating",
+      "Formal living room with panelled walls, deep sofas and warm brass lighting",
     cardSpan: "tall",
     summary:
       "Travertine, walnut and soft linen: an interior tuned to the way the family actually lives.",
