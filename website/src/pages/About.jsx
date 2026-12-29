@@ -98,28 +98,34 @@ export default function About() {
             </Reveal>
 
             <Reveal className="about-intro__body" delay={1}>
-              <p className="eyebrow eyebrow--muted">Introduction</p>
+              <p className="eyebrow eyebrow--muted">
+                Architecture | Interior Design | Renovation &amp; Fit-Out |
+                Landscape Design
+              </p>
               <h2 className="h2">
                 Thoughtful design, delivered with technical precision.
               </h2>
               <p className="body-copy">
-                The studio was founded on a simple position: a building is only
-                as good as the weakest detail in it. That belief shapes how we
-                work — carefully at the drawing stage, and just as carefully on
-                site.
+                CUTTING EDGE CENTURY LLC is a multidisciplinary design and
+                execution company specializing in architecture, interior design,
+                renovation and fit-out, and landscape solutions. We deliver
+                tailored solutions for residential properties, villas,
+                commercial spaces, and offices, creating environments that
+                combine functionality, quality, and refined aesthetics.
               </p>
               <p className="body-copy">
-                Our work spans private villas, residential interiors, commercial
-                and retail environments, hospitality and landscape. Some projects
-                begin with an empty plot; others begin with a building that needs
-                to be rethought. In every case the process is the same:
-                understand the brief, commit to a clear idea, then resolve it
-                fully.
+                Driven by creativity, technical expertise, and a commitment to
+                precision, we provide comprehensive, turnkey solutions—from
+                initial concept development and design to project execution and
+                final handover.
               </p>
               <p className="body-copy">
-                We are a compact team by choice. It keeps the people who shape
-                the design close to the people who build it, and it means clients
-                deal with the same voices from the first meeting to handover.
+                Our integrated approach brings design vision and practical
+                execution together, ensuring consistency, efficiency, and
+                attention to detail at every stage of the project. Through a
+                commitment to quality craftsmanship and professional standards,
+                we transform ideas into well-designed, functional spaces built to
+                meet our clients’ needs and expectations.
               </p>
             </Reveal>
           </div>
