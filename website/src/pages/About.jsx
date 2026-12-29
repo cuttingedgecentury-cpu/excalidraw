@@ -84,17 +84,34 @@ export default function About() {
         <div className="container">
           <div className="about-intro">
             <Reveal className="about-intro__media">
-              <div className="media media--ratio-45">
-                <img
-                  src="/images/studio.jpg"
-                  alt="Architecture studio worktable with massing models, material samples and drawings"
-                  loading="lazy"
-                />
+              <div className="portrait-pair">
+                <figure className="portrait">
+                  <div className="media media--ratio-45">
+                    <img
+                      src="/images/pegah-rasouli.jpg"
+                      alt="Pegah Rasouli, Architect and Designer at Cutting Edge Century"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>
+                    Pegah Rasouli
+                    <span>Architect &amp; Designer</span>
+                  </figcaption>
+                </figure>
+                <figure className="portrait">
+                  <div className="media media--ratio-45">
+                    <img
+                      src="/images/hooman-khodadoust.jpg"
+                      alt="Hooman Khodadoust, CEO and Manager Director, Designer at Cutting Edge Century"
+                      loading="lazy"
+                    />
+                  </div>
+                  <figcaption>
+                    Hooman Khodadoust
+                    <span>CEO · Manager Director · Designer</span>
+                  </figcaption>
+                </figure>
               </div>
-              <p className="caption-row">
-                <span>The studio</span>
-                <span>Models · Samples · Drawings</span>
-              </p>
             </Reveal>
 
             <Reveal className="about-intro__body" delay={1}>

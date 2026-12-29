@@ -347,6 +347,36 @@
   max-width: 520px;
 }
 
+.portrait-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.6vw, 22px);
+}
+
+.portrait {
+  margin: 0;
+}
+
+.portrait img {
+  object-position: center top;
+}
+
+.portrait figcaption {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: var(--charcoal);
+}
+
+.portrait figcaption span {
+  display: block;
+  color: var(--taupe);
+}
+
 .about-intro__body .h2 {
   max-width: 22ch;
   margin-bottom: 24px;
