@@ -22,18 +22,32 @@ export default function Home() {
       <PageMeta description="Cutting Edge Century designs and delivers exceptional architecture, interiors and design-build projects in Muscat, Oman — from first concept to final handover." />
 
       {/* 01 — Hero */}
-      <section className="hero">
-        <div className="container">
-          <div className="hero__top">
-            <p className="eyebrow">
-              <span className="eyebrow__index">01</span>
-              Architecture &amp; design — Muscat, Oman
-            </p>
-            <p className="micro">Designing spaces. Building experiences.</p>
-          </div>
+      <section className="hero hero--video">
+        <video
+          className="hero__video"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/images/hero-villa.jpg"
+          aria-hidden="true"
+          tabIndex={-1}
+        >
+          <source src="/videos/hero.mp4" type="video/mp4" />
+        </video>
 
-          <div className="hero__grid">
-            <div className="hero__lead">
+        <div className="hero__overlay">
+          <div className="container">
+            <div className="hero__top">
+              <p className="eyebrow">
+                <span className="eyebrow__index">01</span>
+                Architecture &amp; design — Muscat, Oman
+              </p>
+              <p className="micro">Designing spaces. Building experiences.</p>
+            </div>
+
+            <div className="hero__body">
               <h1 className="hero__title">
                 Spaces.
                 <br />
@@ -59,20 +73,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-
-            <figure className="hero__figure">
-              <div className="media media--ratio-43">
-                <img
-                  src="/images/hero-villa.jpg"
-                  alt="White coastal villa above the sea with an infinity pool and landscaped terraces"
-                  fetchPriority="high"
-                />
-              </div>
-              <figcaption className="caption-row">
-                <span>Contemporary villa — Muscat</span>
-                <span>Architecture · Interiors · Landscape</span>
-              </figcaption>
-            </figure>
           </div>
         </div>
       </section>

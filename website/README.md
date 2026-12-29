@@ -7,6 +7,7 @@ small Express + Postgres API in `server/` that stores contact enquiries.
 website/            the site
   index.html        document head, SEO tags, structured data
   public/images/    photography
+  public/videos/    the home hero film (hero.mp4)
   public/fonts/     self-hosted Cormorant Garamond + Manrope
   src/data/         ALL CONTENT lives here (site, projects, journal)
   src/pages/        one file per route
