@@ -769,10 +769,13 @@
 
 .gallery-slider__thumbs {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(0, 132px));
+  grid-template-columns: repeat(var(--thumb-count, 4), minmax(0, 1fr));
   gap: 12px;
   flex: 1 1 auto;
   min-width: 0;
+  max-width: calc(
+    var(--thumb-count, 4) * 148px + (var(--thumb-count, 4) - 1) * 12px
+  );
 }
 
 .gallery-slider__thumb {
@@ -829,8 +832,9 @@
   }
 
   .gallery-slider__thumbs {
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(64px, 1fr));
     gap: 8px;
+    max-width: none;
   }
 
   .gallery-slider__count {

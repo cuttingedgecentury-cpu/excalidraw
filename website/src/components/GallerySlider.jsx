@@ -71,7 +71,10 @@ export default function GallerySlider({ images, label }) {
       </div>
 
       <div className="gallery-slider__foot">
-        <div className="gallery-slider__thumbs">
+        <div
+          className="gallery-slider__thumbs"
+          style={{ "--thumb-count": total }}
+        >
           {images.map((image, position) => (
             <button
               type="button"

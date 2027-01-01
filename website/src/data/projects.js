@@ -119,6 +119,22 @@ export const projects = [
         src: "/images/sands-gallery-4.jpg",
         alt: "Formal living room with panelled walls, deep sofas and warm brass lighting",
       },
+      {
+        src: "/images/sands-gallery-5.jpg",
+        alt: "Dining room with a backlit onyx feature wall, sculptural light and blue upholstered chairs",
+      },
+      {
+        src: "/images/sands-gallery-6.jpg",
+        alt: "Living room with a carved plaster rose wall panel and deep upholstered sofas",
+      },
+      {
+        src: "/images/sands-gallery-7.jpg",
+        alt: "Open living and dining room with a dark timber media wall and gold accents",
+      },
+      {
+        src: "/images/sands-gallery-8.jpg",
+        alt: "Living room with a panelled TV wall, lit oak niches and a low fluted console",
+      },
     ],
     facts: [
       { label: "Scope", value: "Interior design and fit-out" },
