@@ -706,6 +706,32 @@
   gap: clamp(16px, 2.2vw, 30px);
 }
 
+.gallery-slider__figure {
+  margin: 0;
+}
+
+.gallery-slider__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.gallery-slider__count {
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--taupe);
+}
+
+.gallery-slider__controls {
+  display: flex;
+  gap: 8px;
+}
+
 /* ---------- Journal ---------- */
 
 .journal-feature {

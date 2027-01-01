@@ -104,12 +104,20 @@ export const projects = [
     ],
     gallery: [
       {
-        src: "/images/detail-wood.jpg",
-        alt: "Living room with oak ceiling, timber screens and low seating",
+        src: "/images/sands-gallery-1.jpg",
+        alt: "Living room with a media wall, lit oak shelving and a deep sectional sofa",
       },
       {
-        src: "/images/detail-corridor.jpg",
-        alt: "Stone corridor opening to a softly lit lounge with a timber wall",
+        src: "/images/sands-gallery-2.jpg",
+        alt: "Dining room with a marble feature wall, brass chandelier and upholstered chairs",
+      },
+      {
+        src: "/images/sands-gallery-3.jpg",
+        alt: "Open living and dining space with cove lighting and timber flooring",
+      },
+      {
+        src: "/images/sands-gallery-4.jpg",
+        alt: "Formal living room with panelled walls, deep sofas and warm brass lighting",
       },
     ],
     facts: [

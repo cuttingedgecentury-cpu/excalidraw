@@ -3,6 +3,7 @@ import PageMeta from "../components/PageMeta.jsx";
 import Reveal from "../components/Reveal.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
 import ClosingCta from "../components/ClosingCta.jsx";
+import GallerySlider from "../components/GallerySlider.jsx";
 import NotFound from "./NotFound.jsx";
 import { ArrowRight } from "../components/Icons.jsx";
 import { getProject, relatedProjects } from "../data/projects.js";
@@ -172,15 +173,10 @@ export default function ProjectDetail() {
               </h2>
             </div>
           </div>
-          <div className="gallery-grid">
-            {project.gallery.map((image) => (
-              <figure key={image.src}>
-                <div className="media media--ratio-43">
-                  <img src={image.src} alt={image.alt} loading="lazy" />
-                </div>
-              </figure>
-            ))}
-          </div>
+          <GallerySlider
+            images={project.gallery}
+            label={`${project.name} gallery`}
+          />
         </div>
       </section>
 
