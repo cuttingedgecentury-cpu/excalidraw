@@ -7,7 +7,6 @@ export default function GallerySlider({ images, label }) {
 
   if (!total) return null;
 
-  const current = images[index];
   const go = (direction) =>
     setIndex((value) => (value + direction + total) % total);
   const pad = (value) => String(value).padStart(2, "0");
@@ -19,36 +18,61 @@ export default function GallerySlider({ images, label }) {
       aria-roledescription="carousel"
       aria-label={label}
     >
-      <figure className="gallery-slider__figure">
-        <div className="media media--ratio-32">
-          <img src={current.src} alt={current.alt} loading="lazy" />
+      <div className="media media--ratio-32 gallery-slider__stage">
+        {images.map((image, position) => (
+          <img
+            key={image.src}
+            src={image.src}
+            alt={image.alt}
+            className={`gallery-slider__slide${
+              position === index ? " is-active" : ""
+            }`}
+            aria-hidden={position !== index}
+            loading={position === 0 ? "eager" : "lazy"}
+          />
+        ))}
+      </div>
+
+      <div className="gallery-slider__foot">
+        <div className="gallery-slider__thumbs">
+          {images.map((image, position) => (
+            <button
+              type="button"
+              key={image.src}
+              className={`gallery-slider__thumb${
+                position === index ? " is-active" : ""
+              }`}
+              onClick={() => setIndex(position)}
+              aria-label={`Show image ${position + 1} of ${total}`}
+              aria-current={position === index}
+            >
+              <img src={image.src} alt="" loading="lazy" />
+            </button>
+          ))}
         </div>
 
-        <div className="gallery-slider__bar">
+        <div className="gallery-slider__controls">
           <span className="gallery-slider__count" aria-live="polite">
             {pad(index + 1)} / {pad(total)}
           </span>
-
-          <div className="gallery-slider__controls">
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={() => go(-1)}
-              aria-label="Previous image"
-            >
-              <ArrowLeft />
-            </button>
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={() => go(1)}
-              aria-label="Next image"
-            >
-              <ArrowRight />
-            </button>
-          </div>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => go(-1)}
+            aria-label="Previous image"
+          >
+            <ArrowLeft />
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => go(1)}
+            aria-label="Next image"
+          >
+            <ArrowRight />
+          </button>
         </div>
-      </figure>
+      </div>
     </div>
   );
 }
