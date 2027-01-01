@@ -1,9 +1,25 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "./Icons.jsx";
 
 export default function GallerySlider({ images, label }) {
   const [index, setIndex] = useState(0);
+  const [ratio, setRatio] = useState(null);
+  const activeRef = useRef(null);
   const total = images.length;
+
+  useEffect(() => {
+    const image = activeRef.current;
+    if (!image) return;
+
+    const apply = () => {
+      if (image.naturalWidth && image.naturalHeight) {
+        setRatio(image.naturalWidth / image.naturalHeight);
+      }
+    };
+
+    if (image.complete) apply();
+    else image.addEventListener("load", apply, { once: true });
+  }, [index]);
 
   if (!total) return null;
 
@@ -18,10 +34,14 @@ export default function GallerySlider({ images, label }) {
       aria-roledescription="carousel"
       aria-label={label}
     >
-      <div className="media media--ratio-32 gallery-slider__stage">
+      <div
+        className="media gallery-slider__stage"
+        style={ratio ? { "--gallery-ratio": ratio } : undefined}
+      >
         {images.map((image, position) => (
           <img
             key={image.src}
+            ref={position === index ? activeRef : undefined}
             src={image.src}
             alt={image.alt}
             className={`gallery-slider__slide${
@@ -31,6 +51,23 @@ export default function GallerySlider({ images, label }) {
             loading={position === 0 ? "eager" : "lazy"}
           />
         ))}
+
+        <button
+          type="button"
+          className="icon-btn gallery-slider__nav gallery-slider__nav--prev"
+          onClick={() => go(-1)}
+          aria-label="Previous image"
+        >
+          <ArrowLeft />
+        </button>
+        <button
+          type="button"
+          className="icon-btn gallery-slider__nav gallery-slider__nav--next"
+          onClick={() => go(1)}
+          aria-label="Next image"
+        >
+          <ArrowRight />
+        </button>
       </div>
 
       <div className="gallery-slider__foot">
@@ -51,27 +88,9 @@ export default function GallerySlider({ images, label }) {
           ))}
         </div>
 
-        <div className="gallery-slider__controls">
-          <span className="gallery-slider__count" aria-live="polite">
-            {pad(index + 1)} / {pad(total)}
-          </span>
-          <button
-            type="button"
-            className="icon-btn"
-            onClick={() => go(-1)}
-            aria-label="Previous image"
-          >
-            <ArrowLeft />
-          </button>
-          <button
-            type="button"
-            className="icon-btn"
-            onClick={() => go(1)}
-            aria-label="Next image"
-          >
-            <ArrowRight />
-          </button>
-        </div>
+        <span className="gallery-slider__count" aria-live="polite">
+          {pad(index + 1)} / {pad(total)}
+        </span>
       </div>
     </div>
   );
