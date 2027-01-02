@@ -196,6 +196,74 @@ export const projects = [
     ],
   },
   {
+    slug: "maabila-house-renovation",
+    name: "Ma'abila House Renovation",
+    category: "Residential",
+    location: "Ma'abila, Muscat",
+    year: "2026",
+    hero: "/images/renovation-1.jpg",
+    heroAlt:
+      "Renovated entrance hall with walnut wall panelling, a fluted timber screen and warm cove lighting",
+    cardSpan: "tall",
+    summary:
+      "A full renovation and re-decoration of a family house in Ma'abila: dark timber, concealed light and a calmer plan.",
+    overview: [
+      "An existing family house in Ma'abila, renovated room by room without changing its structure. The old exposed brick feature walls, surface-mounted conduits and painted plaster were removed and rebuilt as a single warm material language.",
+      "Walnut panelling, fluted timber screens and full-height mirror now run through the entrance and living rooms, with the services that used to sit on the wall hidden behind joinery and lighting washed into the ceiling.",
+    ],
+    concept:
+      "Keep the house, change its skin. Dark timber and warm light wrap the existing walls so every room reads as part of one interior, and the stone floor is left to carry the daylight.",
+    challenges: [
+      "An occupied house with visible wiring, conduit and equipment on the walls.",
+      "Existing split units, doors and window positions that had to stay.",
+      "A limited budget spread over several rooms, done in stages.",
+    ],
+    solutions: [
+      "Recessed the services into new panelling and joinery, so nothing sits proud of the wall.",
+      "Built the fluted screens and consoles around the existing units and openings.",
+      "Repeated one timber, one stone and one lighting detail throughout so each stage matched the last.",
+    ],
+    materials: [
+      "Walnut veneer panelling",
+      "Fluted solid oak battens",
+      "Antique mirror and bronze framing",
+      "Black powder-coated track lighting",
+      "Warm LED cove and strip lighting",
+    ],
+    gallery: [
+      {
+        src: "/images/renovation-1.jpg",
+        alt: "Renovated entrance hall with walnut panelling, a fluted timber screen and warm cove lighting",
+      },
+      {
+        src: "/images/renovation-2.jpg",
+        alt: "The same hallway before renovation, with an exposed brick feature wall and a wall-mounted television",
+      },
+      {
+        src: "/images/renovation-3.jpg",
+        alt: "Walnut slat wall with a full-height mirror, floating console and glass entrance doors",
+      },
+      {
+        src: "/images/renovation-4.jpg",
+        alt: "The same wall before renovation, with plain plaster, exposed cabling and a brick dado",
+      },
+      {
+        src: "/images/renovation-5.jpg",
+        alt: "Living room with a walnut media wall, lit display niches and layered track lighting",
+      },
+      {
+        src: "/images/renovation-6.jpg",
+        alt: "Living room television wall and the stair nook rebuilt as a lit coffee corner",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Renovation, interior design and decoration" },
+      { label: "Location", value: "Ma'abila, Muscat" },
+      { label: "Year", value: "2026" },
+      { label: "Status", value: "Completed" },
+    ],
+  },
+  {
     slug: "atelier-boutique",
     name: "Atelier Boutique",
     category: "Retail",
