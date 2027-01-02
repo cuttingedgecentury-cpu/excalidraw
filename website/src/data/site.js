@@ -306,7 +306,7 @@ export const services = [
       "Fixtures designed for fast, repeatable installation",
       "Lighting detailed for the objects on display",
     ],
-    related: ["form-and-light", "atelier-boutique", "meridian-gallery"],
+    related: ["cafe-restaurant-stand", "atelier-boutique", "meridian-gallery"],
   },
 ];
 

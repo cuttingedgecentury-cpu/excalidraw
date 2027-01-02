@@ -106,7 +106,7 @@ export default function Home() {
           </div>
 
           <div className="work-foot">
-            <p className="micro">Portfolio — selected work, 2023–2025</p>
+            <p className="micro">Portfolio — selected work, 2023–2027</p>
             <Link to="/portfolio" className="text-link">
               View all projects
               <ArrowUpRight />

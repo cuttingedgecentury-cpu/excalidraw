@@ -39,7 +39,9 @@ export default function Portfolio() {
           </>
         }
         intro="Villas, interiors, workplaces and hospitality environments — each one designed around its site and detailed for the way it will be used."
-        meta={`${projects.length} projects · 2023—2025`}
+        meta={`${projects.length} projects · ${Math.min(
+          ...projects.map((project) => Number(project.year)),
+        )}—${Math.max(...projects.map((project) => Number(project.year)))}`}
       />
 
       <section className="section">
