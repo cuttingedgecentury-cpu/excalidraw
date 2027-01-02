@@ -15,7 +15,7 @@ import { coreServices, principles, processSteps } from "../data/site.js";
 import { projects } from "../data/projects.js";
 
 const featured = projects.slice(0, 5);
-const variants = ["wide", "tall", "", "", ""];
+
 
 export default function Home() {
   return (
@@ -96,12 +96,8 @@ export default function Home() {
           </div>
 
           <div className="work-grid">
-            {featured.map((project, index) => (
-              <ProjectCard
-                key={project.slug}
-                project={project}
-                variant={variants[index]}
-              />
+            {featured.map((project) => (
+              <ProjectCard key={project.slug} project={project} />
             ))}
           </div>
 

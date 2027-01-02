@@ -24,7 +24,6 @@ export const projects = [
     hero: "/images/proj-northbay.jpg",
     heroAlt:
       "White two-storey villa with a pool terrace opening to the sea",
-    cardSpan: "wide",
     summary:
       "A low-slung concrete villa organised around a shaded courtyard and a long view to the water.",
     overview: [
@@ -76,7 +75,6 @@ export const projects = [
     hero: "/images/proj-sands.jpg",
     heroAlt:
       "Formal living room with panelled walls, deep sofas and warm brass lighting",
-    cardSpan: "tall",
     summary:
       "Travertine, walnut and soft linen: an interior tuned to the way the family actually lives.",
     overview: [
@@ -152,7 +150,6 @@ export const projects = [
     hero: "/images/proj-marble.jpg",
     heroAlt:
       "Monolithic travertine kitchen island with walnut cabinetry and plaster hood",
-    cardSpan: "tall",
     summary:
       "A monolithic stone kitchen at the centre of a family home, built around one piece of travertine.",
     overview: [
@@ -204,7 +201,6 @@ export const projects = [
     hero: "/images/renovation-1.jpg",
     heroAlt:
       "Renovated entrance hall with walnut wall panelling, a fluted timber screen and warm cove lighting",
-    cardSpan: "tall",
     summary:
       "A full renovation and re-decoration of a family house in Ma'abila: dark timber, concealed light and a calmer plan.",
     overview: [
@@ -272,7 +268,6 @@ export const projects = [
     hero: "/images/proj-atelier.jpg",
     heroAlt:
       "Boutique interior with lime plaster walls, stone plinths and a bronze clothing rail",
-    cardSpan: "wide",
     summary:
       "A calm, gallery-like retail environment for a fashion label — closer to a private dressing room than a shop.",
     overview: [
@@ -324,7 +319,6 @@ export const projects = [
     hero: "/images/proj-dune.jpg",
     heroAlt:
       "Restaurant interior with plaster arches, leather banquettes and warm pendant lighting",
-    cardSpan: "tall",
     summary:
       "A sixty-cover restaurant built around sculpted plaster arches and a long walnut counter.",
     overview: [
@@ -376,7 +370,6 @@ export const projects = [
     hero: "/images/proj-office.jpg",
     heroAlt:
       "Office interior with a long walnut table, oak slat wall and linen curtains",
-    cardSpan: "wide",
     summary:
       "A workplace that borrows the calm of a residential interior instead of the language of an office.",
     overview: [
@@ -428,7 +421,6 @@ export const projects = [
     hero: "/images/proj-ghala.jpg",
     heroAlt:
       "Walled courtyard garden with stone paving, a water channel and date palms",
-    cardSpan: "tall",
     summary:
       "A walled garden of stone, water and shade, designed to be used after sunset.",
     overview: [
@@ -480,7 +472,6 @@ export const projects = [
     hero: "/images/exhibition-1.jpg",
     heroAlt:
       "Café and restaurant exhibition stand with a black framed canopy, oak counters and a lit brand wall",
-    cardSpan: "wide",
     summary:
       "A 36 m² café and restaurant stand for a foodservice trade fair: two bars, a tasting counter and room to sit.",
     overview: [
@@ -540,7 +531,6 @@ export const projects = [
     hero: "/images/proj-meridian.jpg",
     heroAlt:
       "Double-height travertine lobby with a sculptural stone reception desk and olive tree",
-    cardSpan: "wide",
     summary:
       "A double-height travertine lobby that gives a commercial building a calm, unmistakable arrival.",
     overview: [
@@ -592,7 +582,6 @@ export const projects = [
     hero: "/images/sohar-villa-1.jpg",
     heroAlt:
       "Two-storey villa elevation in fluted white concrete, travertine and walnut, framed by palms",
-    cardSpan: "wide",
     summary:
       "A family villa for Sohar, composed as two stone volumes either side of a tall walnut entrance.",
     overview: [

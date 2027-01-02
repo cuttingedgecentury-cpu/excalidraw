@@ -5,7 +5,7 @@ import ProjectCard from "../components/ProjectCard.jsx";
 import ClosingCta from "../components/ClosingCta.jsx";
 import { projectCategories, projects } from "../data/projects.js";
 
-const spanPattern = ["wide", "tall", "", "", "", "tall", "wide", "half", "half"];
+
 
 export default function Portfolio() {
   const [active, setActive] = useState("All Projects");
@@ -68,12 +68,8 @@ export default function Portfolio() {
             </p>
           ) : (
             <div className="work-grid">
-              {filtered.map((project, index) => (
-                <ProjectCard
-                  key={project.slug}
-                  project={project}
-                  variant={spanPattern[index % spanPattern.length]}
-                />
+              {filtered.map((project) => (
+                <ProjectCard key={project.slug} project={project} />
               ))}
             </div>
           )}

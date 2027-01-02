@@ -1,12 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "./Icons.jsx";
 
-export default function ProjectCard({ project, variant = "", ratio = "" }) {
+export default function ProjectCard({ project, ratio = "" }) {
   return (
-    <Link
-      to={`/portfolio/${project.slug}`}
-      className={`project-card ${variant ? `project-card--${variant}` : ""}`}
-    >
+    <Link to={`/portfolio/${project.slug}`} className="project-card">
       <div className={`media media-hover project-card__media ${ratio}`}>
         <img
           src={project.hero}
