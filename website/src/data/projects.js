@@ -583,6 +583,62 @@ export const projects = [
       { label: "Status", value: "Completed" },
     ],
   },
+  {
+    slug: "sohar-villa",
+    name: "Sohar Villa",
+    category: "Residential",
+    location: "Sohar, Oman",
+    year: "2026",
+    hero: "/images/sohar-villa-1.jpg",
+    heroAlt:
+      "Two-storey villa elevation in fluted white concrete, travertine and walnut, framed by palms",
+    cardSpan: "wide",
+    summary:
+      "A family villa for Sohar, composed as two stone volumes either side of a tall walnut entrance.",
+    overview: [
+      "A new two-storey family villa on a corner plot in Sohar. The house is read from the street as two rendered volumes — one lower and wider, one taller — held apart by a central travertine mass that carries the entrance and the stair.",
+      "Living and guest spaces sit on the ground floor behind full-height glazing, with bedrooms above set back to leave shaded terraces and a deep timber canopy over the arrival.",
+    ],
+    concept:
+      "Two volumes and a stone hinge. Fluted render for the private wings, honed travertine for the core, and walnut joinery at every opening, so the elevation changes character between morning and evening light.",
+    challenges: [
+      "A long street elevation that had to feel calm rather than repetitive.",
+      "Deep summer sun on the west face.",
+      "Privacy from the road without closing the house off.",
+    ],
+    solutions: [
+      "Broke the facade into two rendered wings with a recessed stone core between them.",
+      "A projecting timber canopy and deep reveals shade the glazing.",
+      "Raised planting beds and a low boundary wall screen the ground-floor rooms.",
+    ],
+    materials: [
+      "Fluted white render",
+      "Honed travertine",
+      "Walnut entrance joinery",
+      "Bronze-framed glazing",
+      "Grey stone paving",
+    ],
+    gallery: [
+      {
+        src: "/images/sohar-villa-1.jpg",
+        alt: "Front elevation of the villa with a walnut entrance between travertine piers",
+      },
+      {
+        src: "/images/sohar-villa-2.jpg",
+        alt: "Three-quarter view of the villa with the timber canopy over the entrance and palm planting",
+      },
+      {
+        src: "/images/sohar-villa-3.jpg",
+        alt: "Corner view showing the fluted render wings, upper balcony and driveway",
+      },
+    ],
+    facts: [
+      { label: "Scope", value: "Architecture and interiors" },
+      { label: "Location", value: "Sohar, Oman" },
+      { label: "Year", value: "2026" },
+      { label: "Status", value: "In design" },
+    ],
+  },
 ];
 
 export const getProject = (slug) => projects.find((p) => p.slug === slug);
